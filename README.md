@@ -38,12 +38,12 @@ I'm Adarsh, a Python Full Stack Developer from Kerala, India, passionate about b
 
 ### Languages
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,cs,html,css" />
+  <img src="https://skillicons.dev/icons?i=python,ts,js,java,bash,html,css" />
 </p>
 
 ### Frameworks & Libraries
 <p>
-  <img src="https://skillicons.dev/icons?i=django,react,nextjs,nodejs,express,tailwind,bootstrap" />
+  <img src="https://skillicons.dev/icons?i=django,fastapi,nextjs,react,nodejs,express,prisma,tailwind,bootstrap,vite" />
 </p>
 
 ### Databases
@@ -53,14 +53,34 @@ I'm Adarsh, a Python Full Stack Developer from Kerala, India, passionate about b
 
 ### Tools & Platforms
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,postman,aws,firebase,linux,vscode,figma" />
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,postman,aws,firebase,linux,vscode,figma" />
 </p>
 
+### Creative & Motion *(optional)*
+<p>
+  <img src="https://skillicons.dev/icons?i=ps,ai,pr,ae" />
+</p>
+
+**Also working with:** Django REST Framework · LangGraph · Playwright E2E · Zod · JWT
 ---
 
 ## 💻 Featured Projects
 
 <table>
+<tr>
+<td width="50%">
+<h3>🏢 Horizon Portal</h3>
+<p>Role-based HR, Payroll, Finance, and Operations portal with 34 protected API routes, 441-employee directory, INR payslips, 4,844-task Kanban board, and AI insights.</p>
+<p><b>Tech:</b> Next.js 16 · TypeScript · PostgreSQL · Prisma · Tailwind CSS v4 · Playwright</p>
+<a href="https://github.com/Adarshxox/horizon-portal">View Repository →</a> · <a href="https://horizon-portal-xnp2.vercel.app">Live Demo →</a>
+</td>
+<td width="50%">
+<h3>🩺 AI-Powered Healthcare CRM</h3>
+<p>AI-powered CRM for healthcare professional (HCP) interactions enabling field reps to log visits, generate AI-assisted summaries, and streamline documentation workflows.</p>
+<p><b>Tech:</b> React · FastAPI · LangGraph · PostgreSQL</p>
+<a href="https://github.com/Adarshxox/Project1.git">View Repository →</a>
+</td>
+</tr>
 <tr>
 <td width="50%">
 <h3>🛒 CartNest</h3>
@@ -98,7 +118,6 @@ I'm Adarsh, a Python Full Stack Developer from Kerala, India, passionate about b
 </p>
 
 ---
-
 
 ## 📊 GitHub Analytics
 

@@ -61,13 +61,11 @@ I'm Adarsh, a Python Full Stack Developer from Kerala, India, passionate about b
   <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white" />
   <img src="https://img.shields.io/badge/LLM_APIs_%26_AI_Agents-4F46E5?style=for-the-badge" />
   <img src="https://img.shields.io/badge/AI_Workflows_%26_Insights-0EA5E9?style=for-the-badge" />
-</p>
-
   <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" />
   <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white" />
   <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
-  
+</p>  
 ### Creative & Motion *(optional)*
 <p>
   <img src="https://skillicons.dev/icons?i=ps,ai,pr,ae" />
